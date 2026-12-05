@@ -1,0 +1,66 @@
+{
+ "summary": {
+  "ran_at": 1796467965,
+  "candidates": 95,
+  "records": 368,
+  "checked": 125,
+  "play_requests": 126,
+  "results": {
+   "_listing_read_ok": 121,
+   "VERIFIED_DISCOUNT": 24,
+   "VERIFIED_FREE": 7,
+   "REJECTED": 93,
+   "VERIFICATION_FAILED": 1
+  },
+  "removed_by_retention": 0,
+  "published": {
+   "us": 31
+  },
+  "developer_expansion": {
+   "pages_read": 1,
+   "new_candidates": 1,
+   "errors": 0
+  },
+  "backlog_unchecked": 0
+ },
+ "sources": {
+  "manual_watchlist": {
+   "name": "Curated watchlist (our own list)",
+   "enabled": true,
+   "last_run": 1796467965,
+   "status": "ok",
+   "last_success": 1796467965,
+   "last_count": 95
+  },
+  "reddit_googleplaydeals": {
+   "name": "r/googleplaydeals via Reddit OAuth Data API",
+   "enabled": true,
+   "last_run": 1796467965,
+   "status": "skipped",
+   "note": "missing_credentials"
+  },
+  "wearosfaces_partner_feed": {
+   "name": "WearOS Faces (deals + coupons)",
+   "enabled": false,
+   "status": "disabled",
+   "note": "pending: site terms forbid automated scraping; ask the owner for a feed"
+  },
+  "appbrain_deals": {
+   "name": "AppBrain deals",
+   "enabled": false,
+   "status": "disabled",
+   "note": "pending: commercial data company with a paid API; ask before reuse"
+  },
+  "appagg_deals": {
+   "name": "AppAgg deals",
+   "enabled": false,
+   "status": "disabled",
+   "note": "blocked: pages sit behind a JavaScript bot check; no documented feed found"
+  },
+  "developer_expansion": {
+   "name": "Other apps by developers who have a live deal (Google Play developer pages)",
+   "enabled": true,
+   "status": "built_in"
+  }
+ }
+}
