@@ -1,0 +1,11 @@
+{
+ "schema_version": 1,
+ "generated_at": 1798283056,
+ "countries": [
+  {
+   "code": "US",
+   "count": 64,
+   "file": "deals_us.json"
+  }
+ ]
+}
